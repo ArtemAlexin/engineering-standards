@@ -24,6 +24,7 @@
 | Транзакционную публикацию и повторную доставку | [Transactional Outbox](docs/technology/outbox-usage.md) |
 | Бины, транзакции или HTTP-адаптер на Spring Boot | [Spring Boot](docs/technology/spring-boot-usage.md) |
 | Рукописный Java-код | [Java](docs/technology/java-usage.md) |
+| Контекст выполнения, потоки, callbacks или async-код | [Виртуальные потоки и контекст](docs/technology/java-usage.md#virtual-threads-context) |
 | HTTP-контракт, кодогенерацию или публичные ошибки | [OpenAPI](docs/technology/openapi-usage.md) |
 | Схему, запросы, миграции или генерацию запросов на выбранном стеке | [PostgreSQL / jOOQ / Liquibase](docs/technology/postgresql-persistence-usage.md) |
 | Контейнеры и реальные зависимости тестов | [Testcontainers](docs/technology/testcontainers-usage.md) |
